@@ -1,0 +1,14 @@
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\classAndObject\obj\Debug\net8.0\classAndObject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\classAndObject\obj\Debug\net8.0\classAndObject.AssemblyInfoInputs.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\classAndObject\obj\Debug\net8.0\classAndObject.AssemblyInfo.cs
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\classAndObject\obj\Debug\net8.0\classAndObject.csproj.CoreCompileInputs.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\classAndObject\bin\Debug\net8.0\classAndObject.exe
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\classAndObject\bin\Debug\net8.0\classAndObject.deps.json
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\classAndObject\bin\Debug\net8.0\classAndObject.runtimeconfig.json
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\classAndObject\bin\Debug\net8.0\classAndObject.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\classAndObject\bin\Debug\net8.0\classAndObject.pdb
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\classAndObject\obj\Debug\net8.0\classAndObject.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\classAndObject\obj\Debug\net8.0\refint\classAndObject.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\classAndObject\obj\Debug\net8.0\classAndObject.pdb
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\classAndObject\obj\Debug\net8.0\classAndObject.genruntimeconfig.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\classAndObject\obj\Debug\net8.0\ref\classAndObject.dll

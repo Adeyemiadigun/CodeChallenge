@@ -1,0 +1,14 @@
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\firstAssignment\bin\Debug\net8.0\firstAssignment.exe
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\firstAssignment\bin\Debug\net8.0\firstAssignment.deps.json
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\firstAssignment\bin\Debug\net8.0\firstAssignment.runtimeconfig.json
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\firstAssignment\bin\Debug\net8.0\firstAssignment.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\firstAssignment\bin\Debug\net8.0\firstAssignment.pdb
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\firstAssignment\obj\Debug\net8.0\firstAssignment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\firstAssignment\obj\Debug\net8.0\firstAssignment.AssemblyInfoInputs.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\firstAssignment\obj\Debug\net8.0\firstAssignment.AssemblyInfo.cs
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\firstAssignment\obj\Debug\net8.0\firstAssignment.csproj.CoreCompileInputs.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\firstAssignment\obj\Debug\net8.0\firstAssignment.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\firstAssignment\obj\Debug\net8.0\refint\firstAssignment.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\firstAssignment\obj\Debug\net8.0\firstAssignment.pdb
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\firstAssignment\obj\Debug\net8.0\firstAssignment.genruntimeconfig.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\firstAssignment\obj\Debug\net8.0\ref\firstAssignment.dll

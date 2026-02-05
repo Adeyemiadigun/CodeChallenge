@@ -1,0 +1,14 @@
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\AbstractionClassWork\bin\Debug\net8.0\AbstractionClassWork.exe
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\AbstractionClassWork\bin\Debug\net8.0\AbstractionClassWork.deps.json
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\AbstractionClassWork\bin\Debug\net8.0\AbstractionClassWork.runtimeconfig.json
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\AbstractionClassWork\bin\Debug\net8.0\AbstractionClassWork.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\AbstractionClassWork\bin\Debug\net8.0\AbstractionClassWork.pdb
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\AbstractionClassWork\obj\Debug\net8.0\AbstractionClassWork.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\AbstractionClassWork\obj\Debug\net8.0\AbstractionClassWork.AssemblyInfoInputs.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\AbstractionClassWork\obj\Debug\net8.0\AbstractionClassWork.AssemblyInfo.cs
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\AbstractionClassWork\obj\Debug\net8.0\AbstractionClassWork.csproj.CoreCompileInputs.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\AbstractionClassWork\obj\Debug\net8.0\AbstractionClassWork.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\AbstractionClassWork\obj\Debug\net8.0\refint\AbstractionClassWork.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\AbstractionClassWork\obj\Debug\net8.0\AbstractionClassWork.pdb
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\AbstractionClassWork\obj\Debug\net8.0\AbstractionClassWork.genruntimeconfig.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\AbstractionClassWork\obj\Debug\net8.0\ref\AbstractionClassWork.dll

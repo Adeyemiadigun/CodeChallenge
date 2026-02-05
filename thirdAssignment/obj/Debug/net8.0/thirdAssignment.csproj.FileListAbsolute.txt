@@ -1,0 +1,14 @@
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\thirdAssignment\bin\Debug\net8.0\thirdAssignment.exe
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\thirdAssignment\bin\Debug\net8.0\thirdAssignment.deps.json
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\thirdAssignment\bin\Debug\net8.0\thirdAssignment.runtimeconfig.json
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\thirdAssignment\bin\Debug\net8.0\thirdAssignment.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\thirdAssignment\bin\Debug\net8.0\thirdAssignment.pdb
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\thirdAssignment\obj\Debug\net8.0\thirdAssignment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\thirdAssignment\obj\Debug\net8.0\thirdAssignment.AssemblyInfoInputs.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\thirdAssignment\obj\Debug\net8.0\thirdAssignment.AssemblyInfo.cs
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\thirdAssignment\obj\Debug\net8.0\thirdAssignment.csproj.CoreCompileInputs.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\thirdAssignment\obj\Debug\net8.0\thirdAssignment.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\thirdAssignment\obj\Debug\net8.0\refint\thirdAssignment.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\thirdAssignment\obj\Debug\net8.0\thirdAssignment.pdb
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\thirdAssignment\obj\Debug\net8.0\thirdAssignment.genruntimeconfig.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\thirdAssignment\obj\Debug\net8.0\ref\thirdAssignment.dll

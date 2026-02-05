@@ -1,0 +1,14 @@
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\recursionClass\obj\Debug\net8.0\recursionClass.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\recursionClass\obj\Debug\net8.0\recursionClass.AssemblyInfoInputs.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\recursionClass\obj\Debug\net8.0\recursionClass.AssemblyInfo.cs
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\recursionClass\obj\Debug\net8.0\recursionClass.csproj.CoreCompileInputs.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\recursionClass\bin\Debug\net8.0\recursionClass.exe
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\recursionClass\bin\Debug\net8.0\recursionClass.deps.json
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\recursionClass\bin\Debug\net8.0\recursionClass.runtimeconfig.json
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\recursionClass\bin\Debug\net8.0\recursionClass.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\recursionClass\bin\Debug\net8.0\recursionClass.pdb
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\recursionClass\obj\Debug\net8.0\recursionClass.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\recursionClass\obj\Debug\net8.0\refint\recursionClass.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\recursionClass\obj\Debug\net8.0\recursionClass.pdb
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\recursionClass\obj\Debug\net8.0\recursionClass.genruntimeconfig.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\recursionClass\obj\Debug\net8.0\ref\recursionClass.dll

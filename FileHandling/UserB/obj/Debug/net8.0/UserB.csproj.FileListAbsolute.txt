@@ -1,0 +1,14 @@
+C:\Users\Adeyemi Mubarak\Desktop\FileHandling\UserB\bin\Debug\net8.0\UserB.exe
+C:\Users\Adeyemi Mubarak\Desktop\FileHandling\UserB\bin\Debug\net8.0\UserB.deps.json
+C:\Users\Adeyemi Mubarak\Desktop\FileHandling\UserB\bin\Debug\net8.0\UserB.runtimeconfig.json
+C:\Users\Adeyemi Mubarak\Desktop\FileHandling\UserB\bin\Debug\net8.0\UserB.dll
+C:\Users\Adeyemi Mubarak\Desktop\FileHandling\UserB\bin\Debug\net8.0\UserB.pdb
+C:\Users\Adeyemi Mubarak\Desktop\FileHandling\UserB\obj\Debug\net8.0\UserB.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Adeyemi Mubarak\Desktop\FileHandling\UserB\obj\Debug\net8.0\UserB.AssemblyInfoInputs.cache
+C:\Users\Adeyemi Mubarak\Desktop\FileHandling\UserB\obj\Debug\net8.0\UserB.AssemblyInfo.cs
+C:\Users\Adeyemi Mubarak\Desktop\FileHandling\UserB\obj\Debug\net8.0\UserB.csproj.CoreCompileInputs.cache
+C:\Users\Adeyemi Mubarak\Desktop\FileHandling\UserB\obj\Debug\net8.0\UserB.dll
+C:\Users\Adeyemi Mubarak\Desktop\FileHandling\UserB\obj\Debug\net8.0\refint\UserB.dll
+C:\Users\Adeyemi Mubarak\Desktop\FileHandling\UserB\obj\Debug\net8.0\UserB.pdb
+C:\Users\Adeyemi Mubarak\Desktop\FileHandling\UserB\obj\Debug\net8.0\UserB.genruntimeconfig.cache
+C:\Users\Adeyemi Mubarak\Desktop\FileHandling\UserB\obj\Debug\net8.0\ref\UserB.dll

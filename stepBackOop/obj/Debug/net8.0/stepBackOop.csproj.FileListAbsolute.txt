@@ -1,0 +1,14 @@
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\stepBackOop\bin\Debug\net8.0\stepBackOop.exe
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\stepBackOop\bin\Debug\net8.0\stepBackOop.deps.json
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\stepBackOop\bin\Debug\net8.0\stepBackOop.runtimeconfig.json
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\stepBackOop\bin\Debug\net8.0\stepBackOop.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\stepBackOop\bin\Debug\net8.0\stepBackOop.pdb
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\stepBackOop\obj\Debug\net8.0\stepBackOop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\stepBackOop\obj\Debug\net8.0\stepBackOop.AssemblyInfoInputs.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\stepBackOop\obj\Debug\net8.0\stepBackOop.AssemblyInfo.cs
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\stepBackOop\obj\Debug\net8.0\stepBackOop.csproj.CoreCompileInputs.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\stepBackOop\obj\Debug\net8.0\stepBackOop.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\stepBackOop\obj\Debug\net8.0\refint\stepBackOop.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\stepBackOop\obj\Debug\net8.0\stepBackOop.pdb
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\stepBackOop\obj\Debug\net8.0\stepBackOop.genruntimeconfig.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\stepBackOop\obj\Debug\net8.0\ref\stepBackOop.dll

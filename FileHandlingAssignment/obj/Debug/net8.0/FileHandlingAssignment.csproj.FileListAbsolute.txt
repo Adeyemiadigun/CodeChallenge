@@ -1,0 +1,14 @@
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\FileHandlingAssignment\bin\Debug\net8.0\FileHandlingAssignment.exe
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\FileHandlingAssignment\bin\Debug\net8.0\FileHandlingAssignment.deps.json
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\FileHandlingAssignment\bin\Debug\net8.0\FileHandlingAssignment.runtimeconfig.json
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\FileHandlingAssignment\bin\Debug\net8.0\FileHandlingAssignment.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\FileHandlingAssignment\bin\Debug\net8.0\FileHandlingAssignment.pdb
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\FileHandlingAssignment\obj\Debug\net8.0\FileHandlingAssignment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\FileHandlingAssignment\obj\Debug\net8.0\FileHandlingAssignment.AssemblyInfoInputs.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\FileHandlingAssignment\obj\Debug\net8.0\FileHandlingAssignment.AssemblyInfo.cs
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\FileHandlingAssignment\obj\Debug\net8.0\FileHandlingAssignment.csproj.CoreCompileInputs.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\FileHandlingAssignment\obj\Debug\net8.0\FileHandlingAssignment.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\FileHandlingAssignment\obj\Debug\net8.0\refint\FileHandlingAssignment.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\FileHandlingAssignment\obj\Debug\net8.0\FileHandlingAssignment.pdb
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\FileHandlingAssignment\obj\Debug\net8.0\FileHandlingAssignment.genruntimeconfig.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\FileHandlingAssignment\obj\Debug\net8.0\ref\FileHandlingAssignment.dll

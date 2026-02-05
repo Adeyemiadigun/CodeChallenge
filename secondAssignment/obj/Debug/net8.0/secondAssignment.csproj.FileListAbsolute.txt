@@ -1,0 +1,14 @@
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\secondAssignment\obj\Debug\net8.0\secondAssignment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\secondAssignment\obj\Debug\net8.0\secondAssignment.AssemblyInfoInputs.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\secondAssignment\obj\Debug\net8.0\secondAssignment.AssemblyInfo.cs
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\secondAssignment\obj\Debug\net8.0\secondAssignment.csproj.CoreCompileInputs.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\secondAssignment\bin\Debug\net8.0\secondAssignment.exe
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\secondAssignment\bin\Debug\net8.0\secondAssignment.deps.json
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\secondAssignment\bin\Debug\net8.0\secondAssignment.runtimeconfig.json
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\secondAssignment\bin\Debug\net8.0\secondAssignment.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\secondAssignment\bin\Debug\net8.0\secondAssignment.pdb
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\secondAssignment\obj\Debug\net8.0\secondAssignment.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\secondAssignment\obj\Debug\net8.0\refint\secondAssignment.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\secondAssignment\obj\Debug\net8.0\secondAssignment.pdb
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\secondAssignment\obj\Debug\net8.0\secondAssignment.genruntimeconfig.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\secondAssignment\obj\Debug\net8.0\ref\secondAssignment.dll

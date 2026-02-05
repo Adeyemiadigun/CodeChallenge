@@ -1,0 +1,14 @@
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\controlStructure\bin\Debug\net8.0\controlStructure.exe
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\controlStructure\bin\Debug\net8.0\controlStructure.deps.json
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\controlStructure\bin\Debug\net8.0\controlStructure.runtimeconfig.json
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\controlStructure\bin\Debug\net8.0\controlStructure.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\controlStructure\bin\Debug\net8.0\controlStructure.pdb
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\controlStructure\obj\Debug\net8.0\controlStructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\controlStructure\obj\Debug\net8.0\controlStructure.AssemblyInfoInputs.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\controlStructure\obj\Debug\net8.0\controlStructure.AssemblyInfo.cs
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\controlStructure\obj\Debug\net8.0\controlStructure.csproj.CoreCompileInputs.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\controlStructure\obj\Debug\net8.0\controlStructure.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\controlStructure\obj\Debug\net8.0\refint\controlStructure.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\controlStructure\obj\Debug\net8.0\controlStructure.pdb
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\controlStructure\obj\Debug\net8.0\controlStructure.genruntimeconfig.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\controlStructure\obj\Debug\net8.0\ref\controlStructure.dll

@@ -1,0 +1,14 @@
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\loopAssignment\bin\Debug\net8.0\loopAssignment.exe
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\loopAssignment\bin\Debug\net8.0\loopAssignment.deps.json
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\loopAssignment\bin\Debug\net8.0\loopAssignment.runtimeconfig.json
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\loopAssignment\bin\Debug\net8.0\loopAssignment.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\loopAssignment\bin\Debug\net8.0\loopAssignment.pdb
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\loopAssignment\obj\Debug\net8.0\loopAssignment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\loopAssignment\obj\Debug\net8.0\loopAssignment.AssemblyInfoInputs.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\loopAssignment\obj\Debug\net8.0\loopAssignment.AssemblyInfo.cs
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\loopAssignment\obj\Debug\net8.0\loopAssignment.csproj.CoreCompileInputs.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\loopAssignment\obj\Debug\net8.0\loopAssignment.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\loopAssignment\obj\Debug\net8.0\refint\loopAssignment.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\loopAssignment\obj\Debug\net8.0\loopAssignment.pdb
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\loopAssignment\obj\Debug\net8.0\loopAssignment.genruntimeconfig.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\loopAssignment\obj\Debug\net8.0\ref\loopAssignment.dll

@@ -1,0 +1,14 @@
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\dictionaryAssignment\bin\Debug\net8.0\dictionaryAssignment.exe
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\dictionaryAssignment\bin\Debug\net8.0\dictionaryAssignment.deps.json
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\dictionaryAssignment\bin\Debug\net8.0\dictionaryAssignment.runtimeconfig.json
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\dictionaryAssignment\bin\Debug\net8.0\dictionaryAssignment.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\dictionaryAssignment\bin\Debug\net8.0\dictionaryAssignment.pdb
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\dictionaryAssignment\obj\Debug\net8.0\dictionaryAssignment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\dictionaryAssignment\obj\Debug\net8.0\dictionaryAssignment.AssemblyInfoInputs.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\dictionaryAssignment\obj\Debug\net8.0\dictionaryAssignment.AssemblyInfo.cs
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\dictionaryAssignment\obj\Debug\net8.0\dictionaryAssignment.csproj.CoreCompileInputs.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\dictionaryAssignment\obj\Debug\net8.0\dictionaryAssignment.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\dictionaryAssignment\obj\Debug\net8.0\refint\dictionaryAssignment.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\dictionaryAssignment\obj\Debug\net8.0\dictionaryAssignment.pdb
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\dictionaryAssignment\obj\Debug\net8.0\dictionaryAssignment.genruntimeconfig.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\dictionaryAssignment\obj\Debug\net8.0\ref\dictionaryAssignment.dll

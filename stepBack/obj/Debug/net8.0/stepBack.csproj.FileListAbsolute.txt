@@ -1,0 +1,14 @@
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\stepBack\bin\Debug\net8.0\stepBack.exe
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\stepBack\bin\Debug\net8.0\stepBack.deps.json
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\stepBack\bin\Debug\net8.0\stepBack.runtimeconfig.json
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\stepBack\bin\Debug\net8.0\stepBack.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\stepBack\bin\Debug\net8.0\stepBack.pdb
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\stepBack\obj\Debug\net8.0\stepBack.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\stepBack\obj\Debug\net8.0\stepBack.AssemblyInfoInputs.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\stepBack\obj\Debug\net8.0\stepBack.AssemblyInfo.cs
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\stepBack\obj\Debug\net8.0\stepBack.csproj.CoreCompileInputs.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\stepBack\obj\Debug\net8.0\stepBack.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\stepBack\obj\Debug\net8.0\refint\stepBack.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\stepBack\obj\Debug\net8.0\stepBack.pdb
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\stepBack\obj\Debug\net8.0\stepBack.genruntimeconfig.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\stepBack\obj\Debug\net8.0\ref\stepBack.dll

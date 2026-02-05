@@ -1,0 +1,14 @@
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\stepBackLoop\obj\Debug\net8.0\stepBackLoop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\stepBackLoop\obj\Debug\net8.0\stepBackLoop.AssemblyInfoInputs.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\stepBackLoop\obj\Debug\net8.0\stepBackLoop.AssemblyInfo.cs
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\stepBackLoop\obj\Debug\net8.0\stepBackLoop.csproj.CoreCompileInputs.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\stepBackLoop\bin\Debug\net8.0\stepBackLoop.exe
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\stepBackLoop\bin\Debug\net8.0\stepBackLoop.deps.json
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\stepBackLoop\bin\Debug\net8.0\stepBackLoop.runtimeconfig.json
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\stepBackLoop\bin\Debug\net8.0\stepBackLoop.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\stepBackLoop\bin\Debug\net8.0\stepBackLoop.pdb
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\stepBackLoop\obj\Debug\net8.0\stepBackLoop.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\stepBackLoop\obj\Debug\net8.0\refint\stepBackLoop.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\stepBackLoop\obj\Debug\net8.0\stepBackLoop.pdb
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\stepBackLoop\obj\Debug\net8.0\stepBackLoop.genruntimeconfig.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\stepBackLoop\obj\Debug\net8.0\ref\stepBackLoop.dll

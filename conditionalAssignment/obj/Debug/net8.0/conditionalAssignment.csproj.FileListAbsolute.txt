@@ -1,0 +1,14 @@
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\conditionalAssignment\bin\Debug\net8.0\conditionalAssignment.exe
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\conditionalAssignment\bin\Debug\net8.0\conditionalAssignment.deps.json
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\conditionalAssignment\bin\Debug\net8.0\conditionalAssignment.runtimeconfig.json
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\conditionalAssignment\bin\Debug\net8.0\conditionalAssignment.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\conditionalAssignment\bin\Debug\net8.0\conditionalAssignment.pdb
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\conditionalAssignment\obj\Debug\net8.0\conditionalAssignment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\conditionalAssignment\obj\Debug\net8.0\conditionalAssignment.AssemblyInfoInputs.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\conditionalAssignment\obj\Debug\net8.0\conditionalAssignment.AssemblyInfo.cs
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\conditionalAssignment\obj\Debug\net8.0\conditionalAssignment.csproj.CoreCompileInputs.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\conditionalAssignment\obj\Debug\net8.0\conditionalAssignment.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\conditionalAssignment\obj\Debug\net8.0\refint\conditionalAssignment.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\conditionalAssignment\obj\Debug\net8.0\conditionalAssignment.pdb
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\conditionalAssignment\obj\Debug\net8.0\conditionalAssignment.genruntimeconfig.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\conditionalAssignment\obj\Debug\net8.0\ref\conditionalAssignment.dll

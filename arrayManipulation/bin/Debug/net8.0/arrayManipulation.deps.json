@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "arrayManipulation/1.0.0": {
+        "runtime": {
+          "arrayManipulation.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "arrayManipulation/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

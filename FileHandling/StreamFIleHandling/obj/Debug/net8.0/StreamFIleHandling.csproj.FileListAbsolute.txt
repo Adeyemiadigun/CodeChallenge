@@ -1,0 +1,14 @@
+C:\Users\Adeyemi Mubarak\Desktop\FileHandling\StreamFIleHandling\bin\Debug\net8.0\StreamFIleHandling.exe
+C:\Users\Adeyemi Mubarak\Desktop\FileHandling\StreamFIleHandling\bin\Debug\net8.0\StreamFIleHandling.deps.json
+C:\Users\Adeyemi Mubarak\Desktop\FileHandling\StreamFIleHandling\bin\Debug\net8.0\StreamFIleHandling.runtimeconfig.json
+C:\Users\Adeyemi Mubarak\Desktop\FileHandling\StreamFIleHandling\bin\Debug\net8.0\StreamFIleHandling.dll
+C:\Users\Adeyemi Mubarak\Desktop\FileHandling\StreamFIleHandling\bin\Debug\net8.0\StreamFIleHandling.pdb
+C:\Users\Adeyemi Mubarak\Desktop\FileHandling\StreamFIleHandling\obj\Debug\net8.0\StreamFIleHandling.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Adeyemi Mubarak\Desktop\FileHandling\StreamFIleHandling\obj\Debug\net8.0\StreamFIleHandling.AssemblyInfoInputs.cache
+C:\Users\Adeyemi Mubarak\Desktop\FileHandling\StreamFIleHandling\obj\Debug\net8.0\StreamFIleHandling.AssemblyInfo.cs
+C:\Users\Adeyemi Mubarak\Desktop\FileHandling\StreamFIleHandling\obj\Debug\net8.0\StreamFIleHandling.csproj.CoreCompileInputs.cache
+C:\Users\Adeyemi Mubarak\Desktop\FileHandling\StreamFIleHandling\obj\Debug\net8.0\StreamFIleHandling.dll
+C:\Users\Adeyemi Mubarak\Desktop\FileHandling\StreamFIleHandling\obj\Debug\net8.0\refint\StreamFIleHandling.dll
+C:\Users\Adeyemi Mubarak\Desktop\FileHandling\StreamFIleHandling\obj\Debug\net8.0\StreamFIleHandling.pdb
+C:\Users\Adeyemi Mubarak\Desktop\FileHandling\StreamFIleHandling\obj\Debug\net8.0\StreamFIleHandling.genruntimeconfig.cache
+C:\Users\Adeyemi Mubarak\Desktop\FileHandling\StreamFIleHandling\obj\Debug\net8.0\ref\StreamFIleHandling.dll

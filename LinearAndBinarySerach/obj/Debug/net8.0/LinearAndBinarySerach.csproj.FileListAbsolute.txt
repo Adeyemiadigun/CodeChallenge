@@ -1,0 +1,14 @@
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\LinearAndBinarySerach\bin\Debug\net8.0\LinearAndBinarySerach.exe
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\LinearAndBinarySerach\bin\Debug\net8.0\LinearAndBinarySerach.deps.json
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\LinearAndBinarySerach\bin\Debug\net8.0\LinearAndBinarySerach.runtimeconfig.json
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\LinearAndBinarySerach\bin\Debug\net8.0\LinearAndBinarySerach.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\LinearAndBinarySerach\bin\Debug\net8.0\LinearAndBinarySerach.pdb
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\LinearAndBinarySerach\obj\Debug\net8.0\LinearAndBinarySerach.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\LinearAndBinarySerach\obj\Debug\net8.0\LinearAndBinarySerach.AssemblyInfoInputs.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\LinearAndBinarySerach\obj\Debug\net8.0\LinearAndBinarySerach.AssemblyInfo.cs
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\LinearAndBinarySerach\obj\Debug\net8.0\LinearAndBinarySerach.csproj.CoreCompileInputs.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\LinearAndBinarySerach\obj\Debug\net8.0\LinearAndBinarySerach.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\LinearAndBinarySerach\obj\Debug\net8.0\refint\LinearAndBinarySerach.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\LinearAndBinarySerach\obj\Debug\net8.0\LinearAndBinarySerach.pdb
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\LinearAndBinarySerach\obj\Debug\net8.0\LinearAndBinarySerach.genruntimeconfig.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\LinearAndBinarySerach\obj\Debug\net8.0\ref\LinearAndBinarySerach.dll

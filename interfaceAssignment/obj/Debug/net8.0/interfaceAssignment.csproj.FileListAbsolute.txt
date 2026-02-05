@@ -1,0 +1,14 @@
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\interfaceAssignment\bin\Debug\net8.0\interfaceAssignment.exe
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\interfaceAssignment\bin\Debug\net8.0\interfaceAssignment.deps.json
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\interfaceAssignment\bin\Debug\net8.0\interfaceAssignment.runtimeconfig.json
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\interfaceAssignment\bin\Debug\net8.0\interfaceAssignment.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\interfaceAssignment\bin\Debug\net8.0\interfaceAssignment.pdb
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\interfaceAssignment\obj\Debug\net8.0\interfaceAssignment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\interfaceAssignment\obj\Debug\net8.0\interfaceAssignment.AssemblyInfoInputs.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\interfaceAssignment\obj\Debug\net8.0\interfaceAssignment.AssemblyInfo.cs
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\interfaceAssignment\obj\Debug\net8.0\interfaceAssignment.csproj.CoreCompileInputs.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\interfaceAssignment\obj\Debug\net8.0\interfaceAssignment.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\interfaceAssignment\obj\Debug\net8.0\refint\interfaceAssignment.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\interfaceAssignment\obj\Debug\net8.0\interfaceAssignment.pdb
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\interfaceAssignment\obj\Debug\net8.0\interfaceAssignment.genruntimeconfig.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\interfaceAssignment\obj\Debug\net8.0\ref\interfaceAssignment.dll

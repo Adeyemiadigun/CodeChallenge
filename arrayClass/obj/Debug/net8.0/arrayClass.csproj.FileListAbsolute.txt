@@ -1,0 +1,14 @@
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\arrayClass\bin\Debug\net8.0\arrayClass.exe
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\arrayClass\bin\Debug\net8.0\arrayClass.deps.json
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\arrayClass\bin\Debug\net8.0\arrayClass.runtimeconfig.json
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\arrayClass\bin\Debug\net8.0\arrayClass.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\arrayClass\bin\Debug\net8.0\arrayClass.pdb
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\arrayClass\obj\Debug\net8.0\arrayClass.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\arrayClass\obj\Debug\net8.0\arrayClass.AssemblyInfoInputs.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\arrayClass\obj\Debug\net8.0\arrayClass.AssemblyInfo.cs
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\arrayClass\obj\Debug\net8.0\arrayClass.csproj.CoreCompileInputs.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\arrayClass\obj\Debug\net8.0\arrayClass.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\arrayClass\obj\Debug\net8.0\refint\arrayClass.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\arrayClass\obj\Debug\net8.0\arrayClass.pdb
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\arrayClass\obj\Debug\net8.0\arrayClass.genruntimeconfig.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\arrayClass\obj\Debug\net8.0\ref\arrayClass.dll

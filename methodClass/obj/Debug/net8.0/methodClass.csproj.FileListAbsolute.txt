@@ -1,0 +1,14 @@
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\methodClass\bin\Debug\net8.0\methodClass.exe
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\methodClass\bin\Debug\net8.0\methodClass.deps.json
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\methodClass\bin\Debug\net8.0\methodClass.runtimeconfig.json
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\methodClass\bin\Debug\net8.0\methodClass.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\methodClass\bin\Debug\net8.0\methodClass.pdb
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\methodClass\obj\Debug\net8.0\methodClass.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\methodClass\obj\Debug\net8.0\methodClass.AssemblyInfoInputs.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\methodClass\obj\Debug\net8.0\methodClass.AssemblyInfo.cs
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\methodClass\obj\Debug\net8.0\methodClass.csproj.CoreCompileInputs.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\methodClass\obj\Debug\net8.0\methodClass.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\methodClass\obj\Debug\net8.0\refint\methodClass.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\methodClass\obj\Debug\net8.0\methodClass.pdb
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\methodClass\obj\Debug\net8.0\methodClass.genruntimeconfig.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\methodClass\obj\Debug\net8.0\ref\methodClass.dll

@@ -1,0 +1,14 @@
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\arrayManipulation\bin\Debug\net8.0\arrayManipulation.exe
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\arrayManipulation\bin\Debug\net8.0\arrayManipulation.deps.json
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\arrayManipulation\bin\Debug\net8.0\arrayManipulation.runtimeconfig.json
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\arrayManipulation\bin\Debug\net8.0\arrayManipulation.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\arrayManipulation\bin\Debug\net8.0\arrayManipulation.pdb
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\arrayManipulation\obj\Debug\net8.0\arrayManipulation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\arrayManipulation\obj\Debug\net8.0\arrayManipulation.AssemblyInfoInputs.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\arrayManipulation\obj\Debug\net8.0\arrayManipulation.AssemblyInfo.cs
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\arrayManipulation\obj\Debug\net8.0\arrayManipulation.csproj.CoreCompileInputs.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\arrayManipulation\obj\Debug\net8.0\arrayManipulation.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\arrayManipulation\obj\Debug\net8.0\refint\arrayManipulation.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\arrayManipulation\obj\Debug\net8.0\arrayManipulation.pdb
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\arrayManipulation\obj\Debug\net8.0\arrayManipulation.genruntimeconfig.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\arrayManipulation\obj\Debug\net8.0\ref\arrayManipulation.dll

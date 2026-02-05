@@ -1,0 +1,14 @@
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\dictionaryAlgorithms\bin\Debug\net8.0\dictionaryAlgorithms.exe
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\dictionaryAlgorithms\bin\Debug\net8.0\dictionaryAlgorithms.deps.json
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\dictionaryAlgorithms\bin\Debug\net8.0\dictionaryAlgorithms.runtimeconfig.json
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\dictionaryAlgorithms\bin\Debug\net8.0\dictionaryAlgorithms.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\dictionaryAlgorithms\bin\Debug\net8.0\dictionaryAlgorithms.pdb
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\dictionaryAlgorithms\obj\Debug\net8.0\dictionaryAlgorithms.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\dictionaryAlgorithms\obj\Debug\net8.0\dictionaryAlgorithms.AssemblyInfoInputs.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\dictionaryAlgorithms\obj\Debug\net8.0\dictionaryAlgorithms.AssemblyInfo.cs
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\dictionaryAlgorithms\obj\Debug\net8.0\dictionaryAlgorithms.csproj.CoreCompileInputs.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\dictionaryAlgorithms\obj\Debug\net8.0\dictionaryAlgorithms.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\dictionaryAlgorithms\obj\Debug\net8.0\refint\dictionaryAlgorithms.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\dictionaryAlgorithms\obj\Debug\net8.0\dictionaryAlgorithms.pdb
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\dictionaryAlgorithms\obj\Debug\net8.0\dictionaryAlgorithms.genruntimeconfig.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\dictionaryAlgorithms\obj\Debug\net8.0\ref\dictionaryAlgorithms.dll

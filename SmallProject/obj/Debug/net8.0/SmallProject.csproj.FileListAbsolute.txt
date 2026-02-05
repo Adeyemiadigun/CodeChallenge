@@ -1,0 +1,14 @@
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\SmallProject\bin\Debug\net8.0\SmallProject.exe
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\SmallProject\bin\Debug\net8.0\SmallProject.deps.json
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\SmallProject\bin\Debug\net8.0\SmallProject.runtimeconfig.json
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\SmallProject\bin\Debug\net8.0\SmallProject.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\SmallProject\bin\Debug\net8.0\SmallProject.pdb
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\SmallProject\obj\Debug\net8.0\SmallProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\SmallProject\obj\Debug\net8.0\SmallProject.AssemblyInfoInputs.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\SmallProject\obj\Debug\net8.0\SmallProject.AssemblyInfo.cs
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\SmallProject\obj\Debug\net8.0\SmallProject.csproj.CoreCompileInputs.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\SmallProject\obj\Debug\net8.0\SmallProject.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\SmallProject\obj\Debug\net8.0\refint\SmallProject.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\SmallProject\obj\Debug\net8.0\SmallProject.pdb
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\SmallProject\obj\Debug\net8.0\SmallProject.genruntimeconfig.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\SmallProject\obj\Debug\net8.0\ref\SmallProject.dll

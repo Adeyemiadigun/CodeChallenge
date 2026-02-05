@@ -1,0 +1,14 @@
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\multiDimensionalArray\obj\Debug\net8.0\multiDimensionalArray.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\multiDimensionalArray\obj\Debug\net8.0\multiDimensionalArray.AssemblyInfoInputs.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\multiDimensionalArray\obj\Debug\net8.0\multiDimensionalArray.AssemblyInfo.cs
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\multiDimensionalArray\obj\Debug\net8.0\multiDimensionalArray.csproj.CoreCompileInputs.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\multiDimensionalArray\bin\Debug\net8.0\multiDimensionalArray.exe
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\multiDimensionalArray\bin\Debug\net8.0\multiDimensionalArray.deps.json
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\multiDimensionalArray\bin\Debug\net8.0\multiDimensionalArray.runtimeconfig.json
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\multiDimensionalArray\bin\Debug\net8.0\multiDimensionalArray.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\multiDimensionalArray\bin\Debug\net8.0\multiDimensionalArray.pdb
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\multiDimensionalArray\obj\Debug\net8.0\multiDimensionalArray.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\multiDimensionalArray\obj\Debug\net8.0\refint\multiDimensionalArray.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\multiDimensionalArray\obj\Debug\net8.0\multiDimensionalArray.pdb
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\multiDimensionalArray\obj\Debug\net8.0\multiDimensionalArray.genruntimeconfig.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\multiDimensionalArray\obj\Debug\net8.0\ref\multiDimensionalArray.dll

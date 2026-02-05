@@ -1,0 +1,14 @@
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\arrayAssigment\bin\Debug\net8.0\arrayAssigment.exe
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\arrayAssigment\bin\Debug\net8.0\arrayAssigment.deps.json
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\arrayAssigment\bin\Debug\net8.0\arrayAssigment.runtimeconfig.json
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\arrayAssigment\bin\Debug\net8.0\arrayAssigment.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\arrayAssigment\bin\Debug\net8.0\arrayAssigment.pdb
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\arrayAssigment\obj\Debug\net8.0\arrayAssigment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\arrayAssigment\obj\Debug\net8.0\arrayAssigment.AssemblyInfoInputs.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\arrayAssigment\obj\Debug\net8.0\arrayAssigment.AssemblyInfo.cs
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\arrayAssigment\obj\Debug\net8.0\arrayAssigment.csproj.CoreCompileInputs.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\arrayAssigment\obj\Debug\net8.0\arrayAssigment.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\arrayAssigment\obj\Debug\net8.0\refint\arrayAssigment.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\arrayAssigment\obj\Debug\net8.0\arrayAssigment.pdb
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\arrayAssigment\obj\Debug\net8.0\arrayAssigment.genruntimeconfig.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\arrayAssigment\obj\Debug\net8.0\ref\arrayAssigment.dll

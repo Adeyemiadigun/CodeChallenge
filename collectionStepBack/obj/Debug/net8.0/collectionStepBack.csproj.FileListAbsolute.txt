@@ -1,0 +1,14 @@
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\collectionStepBack\obj\Debug\net8.0\collectionStepBack.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\collectionStepBack\obj\Debug\net8.0\collectionStepBack.AssemblyInfoInputs.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\collectionStepBack\obj\Debug\net8.0\collectionStepBack.AssemblyInfo.cs
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\collectionStepBack\obj\Debug\net8.0\collectionStepBack.csproj.CoreCompileInputs.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\collectionStepBack\bin\Debug\net8.0\collectionStepBack.exe
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\collectionStepBack\bin\Debug\net8.0\collectionStepBack.deps.json
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\collectionStepBack\bin\Debug\net8.0\collectionStepBack.runtimeconfig.json
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\collectionStepBack\bin\Debug\net8.0\collectionStepBack.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\collectionStepBack\bin\Debug\net8.0\collectionStepBack.pdb
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\collectionStepBack\obj\Debug\net8.0\collectionStepBack.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\collectionStepBack\obj\Debug\net8.0\refint\collectionStepBack.dll
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\collectionStepBack\obj\Debug\net8.0\collectionStepBack.pdb
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\collectionStepBack\obj\Debug\net8.0\collectionStepBack.genruntimeconfig.cache
+C:\Users\Adeyemi Mubarak\Desktop\Software Development\collectionStepBack\obj\Debug\net8.0\ref\collectionStepBack.dll
